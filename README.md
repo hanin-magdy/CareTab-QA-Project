@@ -45,7 +45,7 @@ No defect was raised against the platform in this cycle.
 
 ## Test data
 
-Every case points to a test data ID, for example TD_AUTH_01. The values behind each ID are in the **Test Data** sheet of `CareTab_Test_Cases.xlsx`, so a case can be run again without guessing what was typed. The executed cases use one registered patient account (`test@caretab.com`) plus fresh addresses for the registration checks.
+Every case points to a test data ID, for example TD_AUTH_01. The values behind each ID are in the **Test Data** sheet of `CareTab_Test_Cases.xlsx`, so a case can be run again without guessing what was typed. The executed cases used the registered patient account `patient.test@caretab.com` and the account created during the registration test, `John.doe@caretab.com`.
 
 ## Traceability
 

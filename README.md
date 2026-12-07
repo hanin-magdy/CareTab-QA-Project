@@ -1,6 +1,6 @@
 # CareTab Healthcare Platform - Manual QA Project
 
-Manual test documentation for Epic 1 of CareTab, a healthcare platform: User Authentication and Account Management. I wrote the cases and ran them by hand, and every result in the test case file is what the platform actually did.
+Manual test documentation for Epic 1 of CareTab, a healthcare platform: User Authentication and Account Management. I wrote all the cases and ran five of them by hand on the platform, and those five record what it actually did. The other thirteen are designed and not run yet.
 
 ## Scope
 

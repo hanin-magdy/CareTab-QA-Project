@@ -4,6 +4,8 @@
 
 Check that a patient can create an account, log in, and reset a password on CareTab, and that the platform rejects the invalid and unsafe input these flows attract.
 
+CareTab is a hypothetical scenario, so this plan describes how the cases would be run, not a run that happened. Nothing in this cycle was executed.
+
 ## Scope
 
 In scope: registration (valid data, duplicate email, duplicate phone, empty and invalid fields, password rules, confirm password mismatch), login (valid, wrong password, unknown email, empty fields, repeated failures), password reset (request, unregistered email, link reuse), the session after logout, and SQL injection and script input on the login and registration forms.
@@ -28,6 +30,7 @@ Manual, black box, one case at a time. Each case carries preconditions, numbered
 
 ## Entry criteria
 
+- An application under test exists and the authentication epic is deployed to it. For this scenario there is none, which is why no case was executed.
 - The authentication epic is deployed to the environment under test.
 - A registered patient account exists and its credentials are known.
 - The registration, login and forgot password pages are reachable.
@@ -53,4 +56,4 @@ Manual, black box, one case at a time. Each case carries preconditions, numbered
 
 ## Effort
 
-Five cases written and executed in the first pass. Thirteen more designed in the second pass to close the coverage gaps. The second pass is not executed yet.
+Eighteen cases designed: five in the first pass and thirteen more in the second to close the coverage gaps. None executed, because the scenario has no application.
